@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="790eb86f-d626-458e-a87b-cbc15f5b5139" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assignment 1/Screenshot 2025-11-27 125415.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assignment 1/Screenshot 2025-11-27 125501.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assignment 1/assignment1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assignment 2/Screenshot 2025-11-27 131058.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assignment 2/Screenshot 2025-11-27 131135.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assignment 2/assignment2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assignment 3/Screenshot 2025-11-27 130917.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assignment 3/hospital_manager.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assignment 4/air_quality_visualizer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assignment 4/aqi_data.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assignment 4/cleaned_air_quality.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assignment 4/daily_aqi.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assignment 4/monthly_pm25.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assignment 4/pm_scatter.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assignment 4/subplot_pm.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assignment 5/data/sample_student_scores.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assignment 5/sample_student_scores.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assignment 5/student_analyzer.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "anjalirathore80541-sys"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/anjalirathore80541-sys/BCA_Python_Assignments.git",
+    "accountId": "7e06bad7-80be-4394-b3d7-d293cf7ad904"
+  }
+}]]></component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 7
+}]]></component>
+  <component name="ProjectId" id="363Hh2rOUu5fUhawcLv4Uu1NHA1" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.air_quality_visualizer.executor": "Run",
+    "Python.assignment2.executor": "Run",
+    "Python.assignment3.executor": "Run",
+    "Python.hospital_manager.executor": "Run",
+    "Python.student_analyzer.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/anjal/OneDrive/Desktop/python Assignment"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\anjal\OneDrive\Desktop\python Assignment\assignment 5" />
+      <recent name="C:\Users\anjal\OneDrive\Desktop\python Assignment\assignment 4" />
+      <recent name="C:\Users\anjal\OneDrive\Desktop\python Assignment\assignment 2" />
+      <recent name="C:\Users\anjal\OneDrive\Desktop\python Assignment\assignment 3" />
+      <recent name="C:\Users\anjal\OneDrive\Desktop\python Assignment" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-b3d66beaba9a-c6efb3732140-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.26199.168" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="790eb86f-d626-458e-a87b-cbc15f5b5139" name="Changes" comment="" />
+      <created>1764228453058</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1764228453058</updated>
+    </task>
+    <servers />
+  </component>
+</project>
